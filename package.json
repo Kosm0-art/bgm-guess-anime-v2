@@ -1,0 +1,14 @@
+{
+  "name": "bgm-guess-anime-v2",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "猜番 Pro — Cloudflare Workers + Durable Objects 动漫猜番与实时联机团建网站",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
